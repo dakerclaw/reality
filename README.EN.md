@@ -311,7 +311,7 @@ bash <(curl -fsSL https://raw.githubusercontent.com/dakerclaw/reality/main/reali
 | Component | Image | Registry |
 | --- | --- | --- |
 | xray engine | `ghcr.io/xtls/xray-core:26.11.9` | GHCR, published by XTLS |
-| sing-box engine | `ghcr.io/sagernet/sing-box:v1.14.4` | GHCR, published by SagerNet |
+| sing-box engine | `ghcr.io/sagernet/sing-box:v1.14.6` | GHCR, published by SagerNet |
 | nginx | `nginx:1.30.6` | Docker Hub official library |
 | haproxy | `haproxy:3.4.7` | Docker Hub official library |
 | certbot | `certbot/certbot:v5.10.0` | Docker Hub, official certbot image |

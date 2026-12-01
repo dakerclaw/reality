@@ -265,7 +265,7 @@ bash <(curl -fsSL https://raw.githubusercontent.com/dakerclaw/reality/main/reali
 | 组件 | 镜像 | 来源 |
 | --- | --- | --- |
 | xray 引擎 | `ghcr.io/xtls/xray-core:26.11.9` | GHCR，XTLS 官方发布 |
-| sing-box 引擎 | `ghcr.io/sagernet/sing-box:v1.14.4` | GHCR，SagerNet 官方发布 |
+| sing-box 引擎 | `ghcr.io/sagernet/sing-box:v1.14.6` | GHCR，SagerNet 官方发布 |
 | nginx | `nginx:1.30.6` | Docker Hub 官方 library |
 | haproxy | `haproxy:3.4.7` | Docker Hub 官方 library |
 | certbot | `certbot/certbot:v5.10.0` | Docker Hub 官方 certbot 镜像 |

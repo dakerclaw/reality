@@ -62,7 +62,7 @@ MENU="Select an option:"
 #             vendors a six-based urllib3 that cannot even be imported on
 #             Python 3.12+.
 image[xray]="ghcr.io/xtls/xray-core:26.11.9"
-image[sing-box]="ghcr.io/sagernet/sing-box:v1.14.4"
+image[sing-box]="ghcr.io/sagernet/sing-box:v1.14.6"
 image[nginx]="nginx:1.30.6"
 image[certbot]="certbot/certbot:v5.10.0"
 image[haproxy]="haproxy:3.4.7"
